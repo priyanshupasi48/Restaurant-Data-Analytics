@@ -1,0 +1,96 @@
+RESTAURANT DATA CLEANING REPORT
+============================================================
+
+Original Rows: 9551
+Original Columns: 21
+Final Rows: 9551
+Final Columns: 21
+Encoding Used: utf-8-sig
+Duplicates Removed: 0
+
+Missing Values Before Cleaning:
+restaurant_id           0
+restaurant_name         0
+country_code            0
+city                    0
+address                 0
+locality                0
+locality_verbose        0
+longitude               0
+latitude                0
+cuisines                9
+average_cost_for_two    0
+currency                0
+has_table_booking       0
+has_online_delivery     0
+is_delivering_now       0
+switch_to_order_menu    0
+price_range             0
+aggregate_rating        0
+rating_color            0
+rating_text             0
+votes                   0
+
+Missing Values After Cleaning:
+restaurant_id           0
+restaurant_name         0
+country_code            0
+city                    0
+address                 0
+locality                0
+locality_verbose        0
+longitude               0
+latitude                0
+cuisines                0
+average_cost_for_two    0
+currency                0
+has_table_booking       0
+has_online_delivery     0
+is_delivering_now       0
+switch_to_order_menu    0
+price_range             0
+aggregate_rating        0
+rating_color            0
+rating_text             0
+votes                   0
+
+Data Types:
+restaurant_id             Int64
+restaurant_name          string
+country_code              Int64
+city                     string
+address                  string
+locality                 string
+locality_verbose         string
+longitude               float64
+latitude                float64
+cuisines                 string
+average_cost_for_two    float64
+currency                 string
+has_table_booking           str
+has_online_delivery         str
+is_delivering_now           str
+switch_to_order_menu        str
+price_range               Int64
+aggregate_rating        float64
+rating_color             string
+rating_text              string
+votes                     Int64
+
+Question Mark Counts:
+restaurant_name         1
+city                    0
+address                 0
+locality                0
+locality_verbose        0
+cuisines                0
+currency                0
+has_table_booking       0
+has_online_delivery     0
+is_delivering_now       0
+switch_to_order_menu    0
+rating_color            0
+rating_text             0
+
+Final Duplicate Count:
+0

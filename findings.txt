@@ -1,0 +1,398 @@
+# RESTAURANT DATA ANALYSIS
+## Project Questions and Answers
+
+**Dataset:** `Restaurant_data_Cleaned.csv`  
+**Total Records:** 9,551  
+**Total Columns:** 21  
+**Total Cities:** 141  
+**Total Countries:** 15  
+
+**Tools Used:** Python, Pandas, NumPy, Matplotlib, Seaborn, MySQL, Power BI
+
+---
+
+## Task 1: Top Three Most Common Cuisines
+
+**Question 1. Determine the top three most common cuisines in the dataset.**
+
+**Answer:**
+
+The analysis identifies the following three most frequently listed cuisines:
+
+| Rank |         | Cuisine |     | Restaurant Count |
+
+| 1 |          | North Indian |        | 3,960 |
+| 2 |          | Chinese      |        | 2,735 |
+| 3 |          | Fast Food    |        | 1,986 |
+
+**Finding:** North Indian is the most popular cuisine in the dataset, followed by Chinese and Fast Food.
+
+## Task 2: Percentage of Restaurants Serving the Top Cuisines
+
+**Question 2. Calculate the percentage of restaurants that serve each of the top cuisines.**
+
+**Formula:**
+
+Percentage = (Cuisine Restaurant Count / Total Restaurants) × 100
+
+| Cuisine |   | Restaurant Count |  | Percentage |
+
+| North Indian    | 3,960 |          | 41.46% |
+| Chinese         | 2,735 |          |28.64%  |
+| Fast Food       | 1,986 |          |20.79%  |
+
+**Finding:** North Indian cuisine has the highest representation, appearing in approximately 41.46% of
+restaurant records.
+
+
+## Task 3: City with the Highest Number of Restaurants
+
+**Question 3. Identify the city with the highest number of restaurants in the dataset.**
+
+**Answer:**
+
+New Delhi has the highest number of restaurants, with 5,473 records.
+
+| City |         Restaurant Count |
+
+| New Delhi |       | 5,473 |
+| Gurgaon   |       | 1,118 |
+| Noida     |       | 1,080 |
+| Faridabad |       | 251   |
+| Ghaziabad |       | 25    |
+
+**Finding:** New Delhi has the largest restaurant concentration in the dataset.
+
+## Task 4: Average Rating of Restaurants in Each City
+
+**Question 4. Calculate the average rating for restaurants in each city.**
+
+
+The following are some of the highest city averages:
+
+| City                  | Average Rating | 
+| Inner City            | 4.90 |        
+| Quezon City           | 4.80 |           
+| Makati City           | 4.65 |            
+| Pasig City            | 4.63 |            
+| Mandaluyong City      | 4.63 |       
+| Beechworth            | 4.60 |        
+| London                | 4.54 |
+| Taguig City           | 4.53 | 
+| Secunderabad          | 4.50 | 
+| Lincoln               | 4.50 | 
+
+
+## Task 5: City with the Highest Average Rating
+
+**Question 5. Determine the city with the highest average rating.**
+
+**Answer:**
+
+Inner City has the highest average restaurant rating of **4.90 out of 5**, based on two rated restaurants.
+
+London has an average rating of approximately 4.54, based on 20 rated restaurants.
+
+**Finding:** Inner City has the highest observed average rating. However, its small sample size means 
+that the result should be interpreted cautiously. London provides a larger sample for comparison.
+
+## Task 6: Distribution of Restaurant Price Ranges
+
+**Question 6. Create a histogram or bar chart to visualize the distribution of price ranges among the 
+restaurants.**
+
+**Answer:**
+
+The restaurant distribution across the four price categories is:
+
+| Price Range      | Restaurant Count |
+
+| 1 |              | 4,444 |
+| 2 |              | 3,113 |
+| 3 |              | 1,408 |
+| 4 |              | 586   |
+
+
+**Finding:** Price Range 1 is the most common category, while Price Range 4 contains the fewest 
+restaurants.
+
+## Task 7: Percentage of Restaurants in Each Price Range
+
+**Question 7. Calculate the percentage of restaurants in each price range category.**
+
+**Formula:**
+
+Price Range Percentage = (Restaurants in Price Range / Total Restaurants) × 100
+
+| Price Range | Restaurants | Percentage |
+
+| 1 |         | 4,444 |     |46.53% |
+| 2 |         | 3,113 |     |32.59% |
+| 3 |         | 1,408 |     |14.74% |
+| 4 |         | 586   |     |6.14%  |
+
+**Finding:** Approximately 79.12% of restaurants belong to Price Range 1 or 2, indicating 
+that the dataset is concentrated in the lower two price categories.
+
+## Task 8: Percentage of Restaurants Offering Online Delivery
+
+**Question 8. Determine the percentage of restaurants that offer online delivery.**
+
+**Answer:**
+
+| Online Delivery      | Restaurants |   | Percentage |
+
+| Yes   |                | 2,451 |        | 25.66% |
+| No    |                | 7,100 |        | 74.34% |
+| Total |                | 9,551 |        | 100%   |
+
+**Formula:**
+
+Online Delivery Percentage = (Restaurants Offering Delivery / Total Restaurants) × 100
+
+**Finding:** Approximately 25.66% of restaurants offer online delivery, while 74.34% do not.
+
+## Task 9: Average Ratings With and Without Online Delivery
+
+**Question 9. Compare the average ratings of restaurants with and without online delivery.**
+
+**Answer:**
+
+| Online Delivery |      | Average Rating |   | Rated Restaurants |
+
+| Yes |                     | 3.38 |             | 2,355 |
+| No  |                     | 3.47 |             | 5,048 |
+
+**Finding:** Restaurants without online delivery have a slightly higher average rating than restaurants offering online delivery.
+
+The difference is approximately 0.09 rating points.
+
+This is a descriptive comparison and does not establish that online delivery availability causes a 
+difference in customer ratings.
+
+*Note: Restaurants with an aggregate rating of zero were excluded from the average rating calculation.*
+
+## Task 10: Distribution of Aggregate Ratings
+
+**Question 10. Analyze the distribution of aggregate ratings and determine the most common rating range.**
+
+**Answer:**
+
+| Rating Category | Restaurant Count |
+
+| Not Rated (0) |   | 2,148 |
+| 1.0–1.9       |   | 3     |
+| 2.0–2.9       |   | 1,430 |
+| 3.0–3.9       |   | 4,590 |
+| 4.0–4.4       |   | 1,079 |
+| 4.5–5.0       |   | 301   |
+
+**Finding:** The most common actual rating range is 3.0–3.9, containing 4,590 restaurants.
+
+There are also 2,148 restaurants with a rating value of zero, which are classified as Not Rated rather 
+than genuine zero-star ratings.
+
+
+
+## Task 11: Average Number of Votes Received by Restaurants
+
+**Question 11. Calculate the average number of votes received by restaurants.**
+
+**Answer:**
+
+| Metric        | Value |
+
+| Total Votes   | 1,498,645 |
+| Average Votes | 156.91    |
+| Median Votes  | 31        |
+
+**Finding:** Restaurants receive an average of approximately 157 votes. However, the median is only 31 
+votes.
+
+The difference indicates that vote distribution is uneven, with some restaurants receiving substantially 
+more votes than others.
+
+## Task 12: Most Common Cuisine Combinations
+
+**Question 12. Identify the most common combinations of cuisines in the dataset.**
+
+**Answer:**
+
+| Rank | Cuisine Combination |             |  Restaurant Count |
+
+| 1    | North Indian                      |      | 936 |
+| 2    | Chinese, North Indian             |      | 616 |
+| 3    | Mughlai, North Indian             |      | 395 |
+| 4    | Chinese                           |      | 354 |
+| 5    | Fast Food                         |      | 354 |
+| 6    | Chinese, Mughlai, North Indian    |      | 306 |
+| 7    | Cafe                              |      | 299 |
+| 8    | Bakery                            |      | 218 |
+| 9    | Bakery, Desserts                  |      | 182 |
+| 10   | Chinese, Fast Food                |      | 159 |
+
+**Finding:** North Indian and Chinese combinations are particularly common in the dataset.
+
+## Task 13: Relationship Between Cuisine Combinations and Ratings
+
+**Question 13. Determine if certain cuisine combinations tend to have higher ratings.**
+
+**Answer:**
+
+The following cuisine combinations have relatively high average ratings. Only combinations with at least 10 rated restaurants are included.
+
+| Cuisine Combination | Average Rating |     | Restaurants |
+
+| Modern Indian              | 4.35 |        | 11  |
+| Indian                     | 4.25 |        | 18  |
+| Seafood                    | 4.11 |        | 14  |
+| Cafe, Continental, Italian | 4.11 |        | 18  |
+| Thai                       | 4.10 |        | 16  |
+| American, Burger           | 4.07 |        | 16  |
+| Japanese, Sushi            | 4.06 |        | 20  |
+| Bakery, Cafe, Desserts     | 4.03 |        | 11  |
+| Cafe, Desserts             | 3.97 |        | 11  |
+| Italian                    | 3.95 |        | 50  |
+
+**Finding:** Modern Indian has the highest average rating in this comparison, at approximately 4.35.
+
+
+## Task 14: Plot Restaurant Locations on a Map
+
+**Question 14. Plot the locations of restaurants on a map using longitude and latitude coordinates.**
+
+**Answer:**
+
+Power Bi Visualization 
+
+**Finding:** The map helps identify restaurant concentration, geographical distribution, and areas with a high density of restaurants.
+
+## Task 15: Restaurant Location Patterns and Clusters
+
+**Question 15. Identify any patterns or clusters of restaurants in specific areas.**
+
+**Answer:**
+
+The geographical analysis identifies the following high-concentration localities:
+
+| City |              | Locality |        | Restaurant Count |
+
+| New Delhi           | Connaught Place   | 122 |
+| New Delhi           | Rajouri Garden    | 98  |
+| New Delhi           | Defence Colony    | 85  |
+| New Delhi           | Malviya Nagar     | 84  |
+| New Delhi           | Pitampura         | 83  |
+| New Delhi           | Shahdara          | 81  |
+| New Delhi           | Rajinder Nagar    | 79  |
+| New Delhi           | Satyaniketan      | 75  |
+| Noida               | Sector 18         | 75  |
+| New Delhi           | Karol Bagh        | 75  |
+
+**Finding:** Connaught Place has the highest restaurant concentration among the listed localities.
+
+The results show that restaurant locations are concentrated in several commercial and dining areas, 
+particularly within New Delhi.
+
+## Task 16: Identify Restaurant Chains in the Dataset
+
+**Question 16. Identify if there are any restaurant chains present in the dataset.**
+
+**Answer:**
+
+Yes. The analysis identifies **744 repeated restaurant names** with at least two distinct restaurant IDs.
+
+Some of the restaurant names with the highest outlet counts are:
+
+| Restaurant Chain | Outlet Count |
+
+| Cafe Coffee Day  | 83 |
+| Domino's Pizza   | 79 |
+| Subway           | 63 |
+| Green Chick Chop | 51 |
+| McDonald's       | 48 |
+| Keventers        | 34 |
+| Pizza Hut        | 30 |
+| Giani            | 29 |
+| Baskin Robbins   | 28 |
+| Barbeque Nation  | 26 |
+
+**Finding:** Cafe Coffee Day has the highest number of outlets, followed by Domino's Pizza and Subway.
+
+*Note: Repeated restaurant names are used as an approximate method of identifying chains.*
+
+## Task 17: Analyze Ratings and Popularity of Restaurant Chains
+
+**Question 17. Analyze the ratings and popularity of different restaurant chains.**
+
+**Answer:**
+
+Restaurant chain popularity is evaluated using outlet count and total votes, while performance is 
+compared using average ratings.
+
+### A. Chains with the Highest Outlet Counts
+
+| Restaurant Chain |     |  Outlets |  Average Rating | Total Votes |
+
+| Cafe Coffee Day        | 83 |      | 3.00 |          | 2,428 |
+| Domino's Pizza         | 79 |      | 2.93 |          | 6,643 |
+| Subway                 | 63 |      | 3.00 |          | 6,124 |
+| Green Chick Chop       | 51 |      | 3.10 |          | 964   |
+| McDonald's             | 48 |      | 3.41 |          | 5,291 |
+| Keventers              | 34 |      | 3.37 |          | 1,263 |
+| Pizza Hut              | 30 |      | 3.43 |          | 4,961 |
+| Giani                  | 29 |      | 3.25 |          | 854   |
+| Baskin Robbins         | 28 |      | 3.26 |          | 428   |
+| Barbeque Nation        | 26 |      | 4.35 |          | 28,142|
+
+### B. Highest-Rated Chains With at Least 10 Outlets
+
+| Restaurant Chain |           | Outlets |     | Average Rating |
+
+| Barbeque Nation  |           | 26 |          |  4.35 |
+| Starbucks        |           | 18 |          |  3.81 |
+| Chaayos          |           | 18 |          |  3.75 |
+| Dunkin' Donuts   |           | 22 |          |  3.63 |
+| Haldiram's       |           | 16 |          |  3.63 |
+| Burger Point     |           | 11 |          |  3.46 |
+| Costa Coffee     |           | 20 |          |  3.45 |
+| Behrouz Biryani  |           | 13 |          |  3.45 |
+| Bikanervala      |           | 14 |          |  3.44 |
+| Pizza Hut        |           | 30 |          |  3.43 |
+
+**Finding:**
+
+- Cafe Coffee Day has the highest outlet count, with 83 outlets.
+- Barbeque Nation has the highest average rating among chains with at least 10 outlets, at 4.35.
+- Barbeque Nation also receives 28,142 total votes across 26 outlets.
+
+This suggests that outlet expansion and customer ratings measure different aspects of restaurant chain 
+performance.
+
+
+
+# Overall Project Conclusion
+
+The Restaurant Data Analysis project provides insights into restaurant distribution, cuisine 
+preferences, ratings, pricing categories, online delivery services, geographic concentration, and 
+restaurant chain performance.
+
+The analysis reveals that:
+
+1. New Delhi has the highest number of restaurants.
+2. North Indian is the most frequently listed cuisine.
+3. Price Range 1 is the most common restaurant category.
+4. Approximately 25.66% of restaurants offer online delivery.
+5. The most common actual restaurant rating range is 3.0–3.9.
+6. Inner City has the highest observed city average rating of 4.90, based on two rated restaurants.
+7. Connaught Place has the highest restaurant concentration among the listed localities.
+8. Cafe Coffee Day has the highest outlet count.
+9. Barbeque Nation has the highest average rating among chains with at least 10 outlets.
+
+Overall, this project demonstrates how Python, SQL, and Power BI can transform raw restaurant data 
+into meaningful business insights and support data-driven decision-making.
+
+
+
+**Project Domain:** Restaurant Data Analysis  
+**Tools:** Python | SQL | MySQL | Power BI | Pandas | NumPy  
+**Project Type:** End-to-End Data Analytics Project
